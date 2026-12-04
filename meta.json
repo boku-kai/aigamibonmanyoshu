@@ -1,0 +1,68 @@
+{
+ "id": "w113",
+ "repo": "aigamibonmanyoshu",
+ "repository": "https://github.com/boku-kai/aigamibonmanyoshu",
+ "title": "藍紙本万葉集",
+ "writer": "伝藤原伊房",
+ "script": "仮名・漢字",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/125.jpg",
+     "thumb": "ndl/1017892/thumbs/125.jpg",
+     "frame": 125,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000125",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      680,
+      432,
+      1112,
+      1728
+     ]
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/112.jpg",
+     "thumb": "ndl/1907743/thumbs/112.jpg",
+     "frame": 112,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000112",
+     "width": 2716,
+     "height": 3877,
+     "rect": [
+      526,
+      588,
+      1620,
+      2428
+     ]
+    }
+   ]
+  }
+ ]
+}
